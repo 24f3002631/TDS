@@ -1,1 +1,4 @@
-Extraction instructions and reproducible agent instructions for GA6 chart.
+Agent instructions for extracting the interactive chart when available:
+1. Fetch question data URL.
+2. Parse interactive chart elements or embedded JSON.
+3. Output the exact revenue values mapped to date codes in report.json.
