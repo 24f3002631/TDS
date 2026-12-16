@@ -1,0 +1,1 @@
+Create a stunning, self-contained 600x600 pixel HTML canvas animation saved as index.html. Features a mesmerizing 3D rotating wireframe torus / donut with glowing particle stars floating in the background and smooth color transitions. No external libraries or assets. Self-contained CSS and JavaScript.

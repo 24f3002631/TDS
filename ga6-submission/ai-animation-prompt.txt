@@ -1,0 +1,5 @@
+Create a self-contained HTML animation saved as index.html. Use only HTML, CSS, and vanilla JavaScript—no external files, fonts, images, or scripts. The animation runs silently in a 600x600 pixel iframe for 10 seconds.
+
+Make something visually impressive: a colorful particle system with 150-200 particles that float, drift, and gently pulse across a dark gradient background. Particles should be small circles in vibrant colors (cyan, magenta, yellow, lime, orange) with subtle glow and trails. Include smooth easing, varied speeds, and gentle sine-wave motion. Add a soft ambient glow that shifts hue slowly over the 10 seconds. Particles should bounce softly off edges and occasionally connect with thin faint lines when close to each other.
+
+The visual should feel calm, modern, and "wow"-worthy. No user interaction needed—it should start automatically. Ensure it fits within 600x600 and runs at 60fps using requestAnimationFrame.

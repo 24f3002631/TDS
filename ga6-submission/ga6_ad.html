@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  body {
+    margin: 0;
+    width: 600px;
+    height: 600px;
+    overflow: hidden;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    font-family: Arial, sans-serif;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+  .card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 30px;
+    width: 480px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    animation: popIn 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+  }
+  h1 {
+    font-size: 32px;
+    margin: 0 0 10px 0;
+    color: #ffd700;
+  }
+  .price {
+    font-size: 48px;
+    font-weight: bold;
+    margin: 15px 0;
+    color: #00ffcc;
+  }
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+    font-size: 20px;
+    text-align: left;
+  }
+  li {
+    margin: 10px 0;
+    display: flex;
+    align-items: center;
+  }
+  li::before {
+    content: "✓";
+    color: #00ffcc;
+    font-weight: bold;
+    margin-right: 10px;
+  }
+  .cta {
+    background: #ff5722;
+    color: white;
+    padding: 12px 30px;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 30px;
+    display: inline-block;
+    margin-top: 10px;
+    box-shadow: 0 4px 15px rgba(255, 87, 34, 0.4);
+    animation: pulse 1.5s infinite;
+  }
+  @keyframes popIn {
+    0% { transform: scale(0.8); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+  }
+  @keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+  }
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>FlexStand for Students</h1>
+  <div class="price">₹299</div>
+  <ul>
+    <li>Folds completely flat for easy carrying</li>
+    <li>Adjustable viewing angle for study & reels</li>
+    <li>Sturdy design built for college life</li>
+  </ul>
+  <div class="cta">Get Yours Today!</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  body {
+    margin: 0;
+    width: 600px;
+    height: 600px;
+    background: #fbfbfb;
+    font-family: Arial, sans-serif;
+    color: #333;
+    padding: 30px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  h1 {
+    font-size: 22px;
+    color: #1a365d;
+    margin: 0 0 5px 0;
+  }
+  .subtitle {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 15px;
+  }
+  .finding {
+    background: #ebf8ff;
+    border-left: 5px solid #3182ce;
+    padding: 10px 15px;
+    font-size: 13px;
+    font-weight: bold;
+    color: #2b6cb0;
+    margin-bottom: 15px;
+    line-height: 1.4;
+  }
+  .grid {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+  }
+  .card {
+    flex: 1;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  }
+  .card h3 {
+    font-size: 13px;
+    margin: 0 0 8px 0;
+    color: #2d3748;
+  }
+  .stat {
+    font-size: 22px;
+    font-weight: bold;
+    color: #2b6cb0;
+    margin-bottom: 5px;
+  }
+  .desc {
+    font-size: 11px;
+    color: #4a5568;
+    line-height: 1.3;
+  }
+  .footer {
+    font-size: 10px;
+    color: #718096;
+    border-top: 1px solid #e2e8f0;
+    padding-top: 8px;
+    display: flex;
+    justify-content: space-between;
+  }
+</style>
+</head>
+<body>
+<div>
+  <h1>India's Air Quality Divergence (1998 vs 2020)</h1>
+  <div class="subtitle">An analysis of PM2.5 annual mean air pollution across 640 Indian districts.</div>
+  
+  <div class="finding">
+    Main Finding: Between 1998 and 2020, average annual PM2.5 air pollution across 640 Indian districts surged by 57.6%, rising from 30.1 µg/m³ to 47.4 µg/m³, with northern Indo-Gangetic plains experiencing the highest absolute levels.
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h3>1998 Mean PM2.5</h3>
+      <div class="stat">30.1 µg/m³</div>
+      <div class="desc">Baseline district average air pollution across India at the turn of the millennium.</div>
+    </div>
+    <div class="card">
+      <h3>2020 Mean PM2.5</h3>
+      <div class="stat">47.4 µg/m³</div>
+      <div class="desc">Recent district average air pollution, reflecting a nationwide industrial and urban increase.</div>
+    </div>
+    <div class="card">
+      <h3>Overall Change</h3>
+      <div class="stat">+57.6%</div>
+      <div class="desc">Significant deterioration in air quality across the monitored districts over 22 years.</div>
+    </div>
+  </div>
+</div>
+
+<div class="footer">
+  <span>Data Source: Development Data Lab SHRUG Dataset (districts.csv & pollution.csv)</span>
+  <span>Metrics: Annual PM2.5 Estimates (1998-2020)</span>
+</div>
+</body>
+</html>
