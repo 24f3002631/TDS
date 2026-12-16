@@ -1,0 +1,1 @@
+Create a self-contained 600x600 pixel HTML animation saved as index.html. Features a vibrant night sky with shooting stars, a futuristic glowing city skyline at the bottom with twinkling lights, and a smooth pulsing neon title "FUTURE" in the center. Use pure HTML/CSS/JS with canvas or DOM elements. Completely self-contained, no external assets.
