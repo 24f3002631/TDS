@@ -1,0 +1,1 @@
+The current chart status banner says 'No chart currently available.' or the deadline has passed. The previous deadline was 19/12/2026, 5:46:00 am IST. Therefore, Task 2 ('The chart without a CSV') is currently closed and no active chart data URL or assignment ID is available to inspect or solve right now.
