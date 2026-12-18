@@ -1,4 +1,1 @@
-Agent instructions for extracting the interactive chart when available:
-1. Fetch question data URL.
-2. Parse interactive chart elements or embedded JSON.
-3. Output the exact revenue values mapped to date codes in report.json.
+No chart currently available.
