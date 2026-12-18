@@ -1,1 +1,5 @@
-No chart currently available.
+# Instructions for extracting the chart without a CSV
+1. Open the chart when available via the exam page.
+2. Read the 12 date values from the SVG/chart element.
+3. Construct the JSON object: {"assignment": "...", "values": {"D01": ..., ...}}
+4. Publish report.json, README.md, and extract.txt to GitHub and submit the commit permalink.
