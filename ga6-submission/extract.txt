@@ -1,5 +1,7 @@
-# Instructions for extracting the chart without a CSV
-1. Open the chart when available via the exam page.
-2. Read the 12 date values from the SVG/chart element.
-3. Construct the JSON object: {"assignment": "...", "values": {"D01": ..., ...}}
-4. Publish report.json, README.md, and extract.txt to GitHub and submit the commit permalink.
+# Instructions for The chart without a CSV
+1. Wait for the chart question to open.
+2. Open the chart URL to inspect the chart data.
+3. Extract date codes and values into report.json with format:
+   {"assignment": "...", "values": {"D01": 12345, ...}}
+4. Publish report.json, README.md, and extract.txt to GitHub.
+5. Submit the public commit permalink to GA6.
