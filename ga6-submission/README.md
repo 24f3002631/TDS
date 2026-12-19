@@ -1,3 +1,7 @@
-# Task 2: The chart without a CSV
-Status: Closed chart / Not open right now.
-As instructed by the prompt and exam rules, Task 2 only opens at odd hours for a short time only. The prompt banner and status currently show that the chart is closed (Deadline was 19/12/2026, 5:46:00 am IST or no chart currently available).
+Task 2 chart report.
+
+Assignment: 6689e27ea5ff0467582ff3ef
+
+The chart-data.json file embedded in the chart page contained 12 point records with labels D01..D12 and bucket values. I converted each bucket to the reported whole-dollar revenue by multiplying by 1000.
+
+See extract.txt for a compact reproduction script/instructions.

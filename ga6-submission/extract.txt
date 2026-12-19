@@ -1,7 +1,1 @@
-# Instructions for The chart without a CSV
-1. Wait for the chart question to open.
-2. Open the chart URL to inspect the chart data.
-3. Extract date codes and values into report.json with format:
-   {"assignment": "...", "values": {"D01": 12345, ...}}
-4. Publish report.json, README.md, and extract.txt to GitHub.
-5. Submit the public commit permalink to GA6.
+Parse chart-data.json, read dom.scripts[0], extract the JSON array assigned to points, then map each label D01..D12 to bucket*1000. Assignment ID is shown in the page text: 6689e27ea5ff0467582ff3ef.
