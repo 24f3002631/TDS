@@ -1,1 +1,9 @@
-Open the chart tab and inspect the embedded data in the page source. The chart script contains a JSON object with points for D01..D12, each with a label and bucket. Use the captured chart-data.json to extract the assignment ID and the exact date values, then write report.json with the assignment and date-to-integer mapping, plus README.md and this extract.txt, and publish the three files.
+Script / instructions:
+
+1. Opened Task 2 chart (questionId=q-night-chart-server).
+2. chart-data.json contains inline script with JSON `points`: each point has label D01..D12 and a numeric `bucket`.
+3. The chart's canvas draw logic maps y = 310 - bucket*13, and axis labels 0k..100k at y=310,245,180,115,50 (each 65px = 25k, so 13px = 5k).
+4. Therefore exact whole-dollar revenue = bucket * 5000.
+5. Extracted buckets: D01=14, D02=9, D03=7, D04=18, D05=8, D06=7, D07=4, D08=14, D09=5, D10=9, D11=5, D12=16.
+6. Values: 70000,45000,35000,90000,40000,35000,20000,70000,25000,45000,25000,80000.
+7. Reported as report.json with assignment 6689e27ea5ff0467582ff3ef.
